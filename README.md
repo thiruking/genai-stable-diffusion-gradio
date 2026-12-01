@@ -67,18 +67,14 @@ demo.launch(share=True)
 ### OUTPUT:
 
 **Model Initialization Output:**
-```text
-Device: cpu
-Loading pipeline components...: 100%
-Model loaded!
-```
+
+<img width="1098" height="245" alt="Screenshot 2026-12-01 204105" src="https://github.com/user-attachments/assets/305546b5-f3fb-4bce-b0da-dfe80339ed9a" />
 
 **Gradio Launch Output:**
-```text
-Colab notebook detected. To show errors in colab notebook, set debug=True in launch()
-* Running on public URL: https://a915369fad2a7aabd2.gradio.live
-```
-- Entered/selected text prompts in the Gradio UI (`Image Generation Using Stable Diffusion`) and generated corresponding synthetic images in the **Generated Image** panel.
+<img width="1000" height="617" alt="Screenshot 2026-12-01 202747" src="https://github.com/user-attachments/assets/3934f55c-1e87-4ab4-bca1-3f2e4b9cdb0a" />
+<img width="1015" height="642" alt="Screenshot 2026-12-01 201415" src="https://github.com/user-attachments/assets/5be58e34-e1dd-41af-b597-08fc108daa55" />
+<img width="1013" height="607" alt="Screenshot 2026-12-01 203539" src="https://github.com/user-attachments/assets/a6c36da1-ff1d-405d-a3e1-da51be6b0a07" />
+
 
 ### RESULT:
 Thus, the Text-to-Image Generation prototype using the `runwayml/stable-diffusion-v1-5` Stable Diffusion model and Gradio framework (`EX07.ipynb`) was successfully implemented, executed, and verified.
