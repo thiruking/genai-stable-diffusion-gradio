@@ -72,7 +72,8 @@ demo.launch(share=True)
 
 **Gradio Launch Output:**
 <img width="1000" height="617" alt="Screenshot 2026-12-01 202747" src="https://github.com/user-attachments/assets/3934f55c-1e87-4ab4-bca1-3f2e4b9cdb0a" />
-<img width="1015" height="642" alt="Screenshot 2026-12-01 201415" src="https://github.com/user-attachments/assets/5be58e34-e1dd-41af-b597-08fc108daa55" />
+<img width="1015" height="642" alt="Screenshot 2026-12-01 201415" src="https://github.com/user-attachments/assets/548266f1-bf07-452f-805e-7a5995677310" />
+
 <img width="1013" height="607" alt="Screenshot 2026-12-01 203539" src="https://github.com/user-attachments/assets/a6c36da1-ff1d-405d-a3e1-da51be6b0a07" />
 
 
